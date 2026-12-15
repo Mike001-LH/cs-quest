@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN" class="theme-light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CS Quest · CSCI 60 → 61 → 62 双模式教学实验室</title>
+    <meta
+      name="description"
+      content="Bilingual interactive CS teaching game covering C++ OOP & Memory, Data Structures & Algorithms, Systems, Qt MVC, ML & Security — with 15 illustrated slide decks, step-by-step live coding, 15 puzzle labs, 37 LeetCode drills, and Mike's hand-drawn diagrams."
+    />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="CS Quest" />
+    <meta property="og:title" content="CS Quest · CSCI 60 → 61 → 62 Interactive CS Academy" />
+    <meta
+      property="og:description"
+      content="15 illustrated bilingual slide decks, 15 step-by-step live coding studios, 15 interactive CS labs, 37 curated LeetCode drills, and Mike's annotated C++ & hand-drawn diagrams."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script>
+      try {
+        var saved = localStorage.getItem('cs_quest_theme_v1');
+        if (saved === 'dark') {
+          document.documentElement.classList.remove('theme-light');
+          document.documentElement.classList.add('theme-dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

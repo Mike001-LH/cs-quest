@@ -1,0 +1,15 @@
+
+short answer questions:
+1, Why did we store the posts as a vector of Post pointers, and not as a vector of Posts? There are two main reasons
+We use a vector of Post pointers to allow polymorphism, so that both Post and IncomingPost can be stored in the same vector.
+Also, using pointers can avoids object slicing, which would lose the derived class information.
+
+2, In IncomingPost::toString(), why can you not access the message field directly? 
+The message field is private in the Post class, since IncomingPost is a derived class of Post, it cannot access the private members of Post directly.
+We can only access the message field through the public methods like Post::toString() or other getter methods provided by the Post class.
+
+3, You want call the Post::toString method for Posts and IncomingPost::toString method for IncomingPost in User::getPostsString. What keyword makes this possible, and where does that keyword go?
+The keyword is "virtual". We need to declare the toString() method in the Post class as virtual.
+
+4, In hours, (approximately) how much time did you spend on this assignment? (there are no wrong answers)
+I spent around 10 hours in total.

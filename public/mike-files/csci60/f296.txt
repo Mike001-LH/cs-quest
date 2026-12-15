@@ -1,0 +1,4 @@
+project_name/
+├── MyClass.h         // 接口文件（声明 class）
+├── MyClass.cpp       // 实现文件（定义函数体）
+└── main.cpp          // 执行文件（包含 main 测试）

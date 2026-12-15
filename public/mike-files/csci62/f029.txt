@@ -1,0 +1,45 @@
+Answer the following questions in a .txt file. Write at most two sentences for each question. With the exception of Question 3, these questions should all be review from your previous CS classes.
+
+1. In the Network class, we stored the users as a vector of User pointers, rather than a vector of Users. Explain one main advantage of this.
+Using a vector of pointers avoids copying large User object to allow dynamic memory allocation.
+As a result, these User objects still exists beyond functions scope.
+
+
+2. In the User class, getFriends returns a reference to the set of friends. Explain the main advantage the returning a reference has over returning the set without reference.
+Returning a reference allows us to access and modify the original set of friends directly, rather than working with a copy of the set. 
+This is more efficient by avoiding unnecessary copying of the set.
+
+
+3. Explain one main advantage of storing the friends as a set, rather than a vector, in the User class.
+A set automatically prevents duplicate entries and keeps the elements in sorted order.
+This is also more efficient since searching in set is (O(log n)) while vector is (O(n)).
+
+
+4. You might have tried implementing readUsers by pushing pointers to Users allocated on the stack, rather than pointers to Users on the heap, such as below. Explain why this will not work.
+// Does not work
+User u (id, name, zip, year, friends);
+users_.push_back(&u);
+The User object u is created on the stack, so it will be destroyed when the function ends.   
+As a result, the pointer to u will point to invalid memory.                                                                                                                             
+
+
+5. Using big-O notation, in terms of the number of vertices n and/or the number of edges m, describe the runtime of the following methods: User::addFriend, Network::addConnection, Network::deleteConnection, Network::numUsers.
+User::addFriend: O(log n)
+This is because the friends are stored in a set, and inserting an element into a set takes O(log n) time.
+
+Network::addConnection: O(n + log n)
+In addConnection, we first need to find the ids of the two users by their names by using getId, which takes O(n) time.
+Then we need to add each user to the other user's friend list by inserting the friend's id into the sets of friends, which takes O(log n) time for each insertion.
+As a result, the overall runtime of addConnection is O(n + log n).
+
+Network::deleteConnection: O(n + log n)
+In deleteConnection, we also need to find the ids of the two users by getId, which takes O(n) time.
+Then we need to check if the two users are friends by checking if one user's id is in the other user's set of friends, which takes O(log n) time.
+As a result, the overall runtime is O(n + log n).
+
+Network::numUsers: O(1)
+The vector users_ stores its size, so we return the number of users in O(1) time.
+
+
+6. In hours, (approximately) how much time did you spend on this assignment? (there are no wrong answers)
+About 10 hours.

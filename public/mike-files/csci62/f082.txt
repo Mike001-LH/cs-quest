@@ -1,0 +1,4 @@
+// [Binary Payload Hex Dump — raw bytes preserved untouched]
+0000:  41 41 41 41 41 41 41 41 41 41 41 41 41 41 41 41  |AAAAAAAAAAAAAAAA|
+0010:  41 41 41 41 41 41 41 41 41 41 41 41 98 04 00 00  |AAAAAAAAAAAA....|
+0020:  01 00 00 00 0A                                   |.....|

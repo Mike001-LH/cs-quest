@@ -1,0 +1,43 @@
+// FILE: stack1.template
+//
+// TEMPLATE CLASS IMPLEMENTED: stack<Item> (see stack1.h for documentation)
+// This file is included in the header file and not compiled separately.
+//
+// INVARIANT for the stack class:
+// 1. The number of items in the stack is in the member variable used.
+// 2. The items in the stack are stored in a partially filled array called
+//    data, with the bottom of the stack at data[0], the next entry at
+//    data[1], and so on, to the top of the stack at data[used - 1].
+
+#include <cassert> // Provides assert
+
+namespace main_savitch_7A
+{
+    template <class Item>
+    const typename stack<Item>::size_type stack<Item>::CAPACITY;
+
+    template <class Item>
+    void stack<Item>::push(const Item& entry)
+    // Library facilities used: cassert
+    {
+        assert(size( ) < CAPACITY);
+        data[used] = entry;
+        ++used;
+    }
+
+    template <class Item>
+    void stack<Item>::pop( )
+    // Library facilities used: cassert
+    {
+        assert(!empty( ));
+        --used;
+    }
+
+    template <class Item>
+    Item stack<Item>::top( ) const
+    // Library facilities used: cassert
+    {
+        assert(!empty( ));
+        return data[used - 1];
+    }
+}

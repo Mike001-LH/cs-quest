@@ -1,0 +1,23 @@
+1, In step 1, which linux commands did you use to (1) create a new folder and (2) copy your files into a new folder?
+(1) mkdir HW2
+(2) cp HW1/*.cpp HW2/
+    cp HW1/*.h HW2/
+
+2, Could any of the breadth-first-search questions (shortestPath and distanceUser) be solved with depth-first-search? Why or why not?
+No, DFS is inefficient, because DFS might find a path but does not guarantee the shortest path. 
+BFS guarantees to find the shortest path in an unweighted graph because it explores all neighbors level by level, while DFS would need to check all possible paths and keep track of the shortest one found, which can be very inefficient
+
+3, Could the depth-first-search question (groups) be solved with breadth-first-search? Why or why not?
+Yes, because both BFS and DFS can be used to explore all vertices in a connected component.
+
+4, Can the suggestFriends problem be solved without breadth-first-search and depth-first-search?
+Yes, we can use a for loop to iterate through all users in the network and check if they are distance 2 from "who" by checking their friend lists. This used two nested for loops, the outer loop goes through the friends of "who", and the inner loop goes through the friends of friends.
+
+5, Using big-O notation, what is the runtime of your shortestPath implementation in terms of n (the number of vertices) and/or m (the number of edges)? 
+O(n + m), where n is the number of users and m is the number of connections. In the worst case, we visit every user and every connection once.
+
+6, Using big-O notation, what is the runtime of your groups implementation in terms of n (the number of vertices) and/or m (the number of edges)?
+O(n + m), where n is the number of users and m is the number of connections. DFS visits every user once and check each connection at most twice (once from each end).
+
+7, In hours, (approximately) how much time did you spend on this assignment? (there are no wrong answers)
+About 7-8 hours.

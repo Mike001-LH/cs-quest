@@ -1,0 +1,17 @@
+{
+  "name": "CS Quest · CSCI 60 → 61 → 62 Interactive CS Academy",
+  "short_name": "CS Quest",
+  "description": "Bilingual interactive CS learning platform covering C++ OOP & Memory, Data Structures & Algorithms, Systems, Qt MVC, ML & Security — with 15 illustrated slide decks, step-by-step live coding, 15 puzzle labs, and 37 LeetCode drills.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
